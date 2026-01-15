@@ -1,0 +1,42 @@
+.container{
+    width: 70%;
+    float: left;
+    height: 73vh;
+    background-color: lightblue;
+}
+.nav{
+    width: 30%;
+    background-color: lightgray;
+    height: 73vh;
+    float: right;
+}
+.nav a{
+    padding: 10px;
+}
+.container h1{
+    text-align: center;
+}
+.item{
+    border: solid 1pt black;
+    width: 250px;
+    height: 300px;
+    overflow: auto;
+    margin: 25px;
+    padding: 20px;
+    display: inline-block;
+    
+}
+.item span{
+    font-size: 15pt;
+    font-style: italic;
+    background-color: yellow;
+    padding: 5px;
+}
+.footer{
+    text-align: center;
+}
+.footer time{
+    font-weight: bold;
+    background-color: orange;
+    padding: 5px;
+}
